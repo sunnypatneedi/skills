@@ -1,5 +1,7 @@
 # AI Lingo + Session Skills
 
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](./LICENSE)
+
 **Six powerful skills for AI-assisted thinking, session orchestration, and project hygiene.**
 
 ## Installation

@@ -5,6 +5,7 @@
 *
 !.gitignore
 !README.md
+!LICENSE
 
 # Explicitly include curated skills for sharing
 !session-reconstruct/
